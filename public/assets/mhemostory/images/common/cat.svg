@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title>Мысық суреті</title>
+  <rect width="256" height="256" rx="54" fill="#ffe3de"/>
+  <path d="M75 72 96 38l22 36M138 74l25-36 18 39" fill="#d98f86"/>
+  <ellipse cx="128" cy="140" rx="70" ry="64" fill="#efa69c"/>
+  <circle cx="128" cy="104" r="54" fill="#f2b3aa"/>
+  <circle cx="108" cy="105" r="7" fill="#35261f"/>
+  <circle cx="149" cy="105" r="7" fill="#35261f"/>
+  <path d="M128 119c8 0 12 6 7 11-4 4-10 4-14 0-5-5-1-11 7-11Z" fill="#4a3028"/>
+  <path d="M92 132h-36M96 145H58M164 132h36M160 145h38" stroke="#7c514b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M183 171c31 4 41 31 19 46-18 12-43 0-36-22" fill="none" stroke="#d98f86" stroke-width="15" stroke-linecap="round"/>
+</svg>
